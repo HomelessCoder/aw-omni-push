@@ -1,0 +1,10 @@
+{
+  "aw_url": "http://localhost:5600",
+  "omni_url": "https://api.omnismith.io/v1",
+  "project_id": "01a23b4d-37fe-73ec-94ef-c773b3cfa564",
+  "employee_key": "amorozov",
+  "employee_name": "Алексей Морозов",
+  "safety_margin_minutes": 5,
+  "first_run_backfill_hours": 24,
+  "max_window_hours": 24
+}

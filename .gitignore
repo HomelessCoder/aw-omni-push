@@ -1,0 +1,8 @@
+# Local settings: employee data and maybe a token. Never commit them.
+config.json
+config.*.json
+!config.example.json
+*.log
+state.json
+__pycache__/
+*.pyc
